@@ -48,6 +48,7 @@
 - [Jaehoon Son](https://github.com/JaehoonSon)
 - [Ashish Verma](https://github.com/ashish39403)
 - [Carson Lin](https://github.com/lstsk)
+- [Harsh Sharma](https://github.com/HarshSharma225)
 - [Arshad zeon] (https://github.com/Arshadx9)
 - [Cesar Ochoa](https://github.com/cesarocbu)
 - [RaymondChan](https://github.com/raymondchan98)
